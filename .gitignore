@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Environment
+.env
+
+# Credentials (ONEMLI: Git'e EKLEME!)
+credentials.json
+
+# ChromaDB - RENDER ICIN GIT'E EKLE!
+# chroma_db/  # <- Bu satir yorum yapildi, chroma_db Git'e eklenecek
+
+# Temp files
+temp_*.jpg
+temp_*.webp
+temp_images/
+
+# Test images
+images/*.jpg
+images/*.png
+images/*.jpeg
+!images/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
